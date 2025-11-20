@@ -1,0 +1,7 @@
+{
+  "name": "Gibi - Township Micro-Commerce",
+  "description": "A blockchain-based payment and financial management platform with AI assistance for township micro-businesses.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
